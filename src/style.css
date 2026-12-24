@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #eef3f6; color: #14283a; font: 15px/1.5 system-ui, sans-serif; }
+main { max-width: 1050px; margin: auto; padding: 16px; }
+.columns { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 800px) { .columns { grid-template-columns: 3fr 2fr; align-items: start; } aside { position: sticky; top: 12px; } }
+input, button, select, textarea { font: inherit; color: inherit; background: #fff; border: 1px solid #cbd8e1; border-radius: 6px; padding: 7px 10px; }
+button { cursor: pointer; }
+nav, .bar, .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.bar { margin: 12px 0; }
+ol { list-style: none; padding: 0; background: #fff; border-radius: 8px; }
+li { padding: 10px; border-bottom: 1px solid #cbd8e1; }
+.row b { flex: 1 1 170px; }
+.reason, textarea, .copy { width: 100%; }
+.reason { margin-top: 8px; }
+textarea { height: 380px; margin-top: 12px; }
+button[aria-pressed="true"], .copy { background: #1d5f99; color: #fff; }
+button.P[aria-pressed="true"] { background: #24734a; }
+button.A[aria-pressed="true"] { background: #b3302f; }
+button.L[aria-pressed="true"] { background: #8a5a00; }
+.warn, .red { color: #b3302f; }
